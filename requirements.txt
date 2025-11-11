@@ -1,0 +1,7 @@
+# Required dependencies (built-in with Python)
+# tkinter - GUI framework (usually comes with Python)
+
+# Optional dependencies for enhanced features
+matplotlib>=3.5.0  # For visual Gantt chart (optional - works without it)
+numpy>=1.21.0      # Required by matplotlib
+
